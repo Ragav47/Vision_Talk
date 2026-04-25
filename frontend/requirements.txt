@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────────────────────────────
+#  Vision Talk — Frontend "Dependencies"
+#
+#  The frontend uses NO npm packages or build tools.
+#  It is pure HTML + CSS + JavaScript — runs directly in the browser.
+#
+#  The only external resource loaded is Google Fonts (via CDN in HTML).
+#  No installation needed for the frontend.
+# ─────────────────────────────────────────────────────────────────────
+
+# Font (loaded via <link> tag in index.html — no install needed)
+Google Fonts: Syne, DM Sans
+  → Already in index.html, loads from: https://fonts.googleapis.com
+
+# ─────────────────────────────────────────────────────────────────────
+#  HOW TO RUN THE FRONTEND:
+#  The frontend is served automatically by the backend (Express).
+#  Just open http://localhost:3000 after starting the backend server.
+#  No separate frontend server needed.
+# ─────────────────────────────────────────────────────────────────────
